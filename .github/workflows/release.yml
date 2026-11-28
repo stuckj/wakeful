@@ -164,7 +164,7 @@ jobs:
           token: ${{ secrets.RELEASE_PAT || github.token }}
 
       - name: Install Nix
-        uses: cachix/install-nix-action@v31
+        uses: cachix/install-nix-action@v32
 
       - name: Sync the version onto the released commit
         id: sync
